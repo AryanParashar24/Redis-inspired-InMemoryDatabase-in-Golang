@@ -1,4 +1,6 @@
 # Redis-Inspired In-Memory Database in Golang
+![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+![Go](https://img.shields.io/badge/Go-1.20+-00ADD8?style=for-the-badge&logo=go)
 
 A lightweight, Redis-inspired **in-memory key-value database** implemented in **Golang**, featuring:
 
