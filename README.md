@@ -84,7 +84,7 @@ AOF makes it easy to understand how Redis ensures crash recovery.
 git clone https://github.com/AryanParashar24/Redis-inspired-InMemoryDatabase-in-Golang.git
 cd Redis-inspired-InMemoryDatabase-in-Golang
 ```
-▶ Run the Server
+Run the Server
 ```bash
 go run main.go
 ```
