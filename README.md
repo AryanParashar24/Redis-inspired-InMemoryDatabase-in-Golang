@@ -18,8 +18,6 @@ This project highlights how modern in-memory databases work at their core and se
 All data is stored inside memory for extremely fast reads/writes.  
 Inspired by Redis’ architecture: minimal latency and straightforward data access.
 
----
-
 ### RESP Protocol Implementation
 The server implements **RESP**, the same protocol used by Redis.
 
@@ -32,8 +30,6 @@ This means:
 
 RESP supports arrays, bulk strings, integers, errors, and simple strings — all handled in your server’s parser.
 
----
-
 ### AOF Persistence (Append-Only File)
 Instead of snapshotting (like Redis RDB), this project uses **AOF persistence**:
 
@@ -42,8 +38,6 @@ Instead of snapshotting (like Redis RDB), this project uses **AOF persistence**:
 - Ensures durability while keeping the architecture simple and transparent
 
 AOF makes it easy to understand how Redis ensures crash recovery.
-
----
 
 ## Supported Commands
 
